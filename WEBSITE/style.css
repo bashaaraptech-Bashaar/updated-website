@@ -1,0 +1,235 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+
+
+li {
+    list-style-type: none;
+}
+
+
+a {
+    text-decoration: none;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white
+
+}
+body {
+    background-image: url(/Images/bg.png);
+  
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 150px;
+padding-right: 200px;
+    background-color: rgb(4, 4, 73);
+    color: rgb(222, 230, 236);
+   box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+
+}
+
+
+
+.brand {
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+  justify-content: center;
+    font-family: "Tagesschrift", system-ui;
+    letter-spacing: 7px;
+    font-size: 30px;
+
+}
+.logo-img {
+    width: 110px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    
+}
+
+.nav-item:hover {
+    
+  
+   border-bottom: 3px solid wheat;
+}
+.herosection {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+}
+.hero-img {
+    width: 500px;
+    height: 500px;
+}
+.web {
+    padding: 100px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+   gap: 30px;
+   justify-content: center;
+}
+.card  {
+    width: 230px;
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    border: 5px solid rgb(5, 2, 26);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.head-img {
+    width: 150px;
+
+    
+}
+p {
+    padding-left: 10px;
+    margin-bottom: 5px;
+    color: rgb(243, 247, 247);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    margin-top: 20px;
+}
+.heading {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 10px;
+}
+.plus-icon {
+   width: 50px;
+  height: 50px;
+    color: rgb(2, 3, 2);
+ font-size:35px ;
+ font-weight: 1000;
+ display: flex;
+ justify-content: space-around;
+ border: 5px solid black;
+ border-radius: 70%;
+   
+}
+.plus-icon:hover {
+     width: 60px;
+  height: 60px;
+    color: rgb(2, 3, 2);
+ font-size:45px ;
+ transition: 10ms;
+ cursor: pointer;
+
+}
+.title {
+    font-family: "Tagesschrift", system-ui;
+    color: rgb(236, 232, 227);
+    letter-spacing: 5px;
+    font-size: 100px;
+}
+.heading-1 {
+    font-family: "Tagesschrift", system-ui;
+    color: rgb(236, 232, 227);
+    letter-spacing: 5px;
+    font-size: 50px;
+}
+.form-card {
+  width: 100%;
+  margin: 50px auto;
+  display: flex;
+  justify-content: center; /* centers card horizontally */
+  align-items: center;     /* centers card vertically */
+}
+
+.form-style {
+  width: 35%;
+  height: 480px;
+  background-color: rgb(25, 28, 221);
+ padding: 30px;
+  border-radius: 12px;
+}
+.FAQ-section {
+    
+    height: 100%;  
+}
+    .form-field {
+       
+        color: antiquewhite;
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+     }
+        .form-field label {
+         color: rgb(255, 255, 255);
+         font-family:'Times New Roman', Times, serif;
+         padding-bottom: 5px;
+        }
+        .form-field input {
+            padding: 4px;
+            border: 1px whitesmoke solid;
+            border-radius: 10px;
+            outline: none;
+        }
+        .form-field textarea {
+            height: 100px;
+            border: 1px solid whitesmoke;
+            border-radius: 4px;
+            outline: none;
+            padding: 4px;
+        }
+       .form-field textarea:focus {
+        border: none;
+       }
+       .form-field textarea:hover {
+     
+        outline: none;
+       }
+       .send-button {
+      margin-top: 20px;
+    padding: 12px ;      
+    text-align: center;   
+    font-size: 18px;
+    font-weight: 900;
+    color: white;
+    background-color: rgb(30, 20, 172);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    
+       }
+       .send-button:hover {
+       background-color:rgb(70, 59, 235);
+        height: fit-content
+       }
+  .footer {
+  
+    margin-top: 30px;
+    background-color: blue;
+    padding: 50px 80px;
+    
+  }
+  .footer-style {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+   
+  }
+  .footer-logo {
+    width: 50px;
+   display: flex;
+   flex-direction: row;
+ margin-top: 10px;
+  }
+   .footer-style a {
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
